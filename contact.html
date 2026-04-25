@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us – Lamborghini</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐂</text></svg>" />
+  <link rel="stylesheet" href="css/shared.css" />
+  <link rel="stylesheet" href="css/forms.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">🐂</span>
+      <span class="logo-text">Lamborghini</span>
+    </a>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li class="dropdown">
+        <a href="#">Models ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="#">Huracán</a></li>
+          <li><a href="#">Urus</a></li>
+          <li><a href="#">Revuelto</a></li>
+          <li><a href="#">Sián</a></li>
+        </ul>
+      </li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="signup.html">Sign Up</a></li>
+      <li><a href="signin.html" class="btn-nav">Sign In</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== PAGE HERO ===== -->
+  <div class="page-hero">
+    <h1>Contact <span>Us</span></h1>
+    <p>Reach out for test drives, model enquiries, or just to talk about the raging bull.</p>
+  </div>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <div style="padding: 0 20px;">
+    <div class="contact-wrapper">
+
+      <!-- LEFT INFO -->
+      <div class="contact-info">
+        <h3>Get in Touch</h3>
+
+        <div class="ci-item">
+          <span class="ci-icon">📍</span>
+          <p>Via Modena, 12<br />40019 Sant'Agata Bolognese, BO, Italy</p>
+        </div>
+        <div class="ci-item">
+          <span class="ci-icon">📞</span>
+          <p><a href="tel:+390516817611">+39 051 6817611</a></p>
+        </div>
+        <div class="ci-item">
+          <span class="ci-icon">✉️</span>
+          <p><a href="mailto:info@lamborghini.com">info@lamborghini.com</a></p>
+        </div>
+        <div class="ci-item">
+          <span class="ci-icon">🕐</span>
+          <p>Mon – Fri: 9:00 AM – 6:00 PM CET<br />Sat: 10:00 AM – 4:00 PM</p>
+        </div>
+        <div class="ci-item">
+          <span class="ci-icon">🌐</span>
+          <p><a href="https://www.lamborghini.com" target="_blank">www.lamborghini.com</a></p>
+        </div>
+
+        <div class="contact-social">
+          <a href="#" title="Instagram">In</a>
+          <a href="#" title="Twitter / X">X</a>
+          <a href="#" title="YouTube">▶</a>
+          <a href="#" title="Facebook">f</a>
+        </div>
+      </div>
+
+      <!-- RIGHT FORM -->
+      <div class="contact-form">
+        <h3>Send a Message</h3>
+
+        <form id="contactForm" action="#" method="post" novalidate>
+
+          <div class="fg-row">
+            <div class="fg">
+              <label for="c_fname">First Name *</label>
+              <input type="text" id="c_fname" name="first_name" placeholder="Your first name" required />
+            </div>
+            <div class="fg">
+              <label for="c_lname">Last Name</label>
+              <input type="text" id="c_lname" name="last_name" placeholder="Your last name" />
+            </div>
+          </div>
+
+          <div class="fg">
+            <label for="c_email">Email Address *</label>
+            <input type="email" id="c_email" name="email" placeholder="you@example.com" required />
+          </div>
+
+          <div class="fg">
+            <label for="c_phone">Phone Number</label>
+            <input type="tel" id="c_phone" name="phone" placeholder="+91 XXXXXXXXXX" maxlength="15" />
+          </div>
+
+          <!-- Subject Dropdown -->
+          <div class="fg">
+            <label for="c_subject">Subject</label>
+            <select id="c_subject" name="subject">
+              <option value="">-- Select subject --</option>
+              <option value="test_drive">Book a Test Drive</option>
+              <option value="model_enquiry">Model Enquiry</option>
+              <option value="ownership">Ownership &amp; Servicing</option>
+              <option value="ad_personam">Ad Personam Customisation</option>
+              <option value="media">Media &amp; Press</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <!-- Enquiry Type — Radio -->
+          <div class="fg">
+            <label>Enquiry Type</label>
+            <div class="radio-group">
+              <label><input type="radio" name="enquiry" value="general" checked /> General</label>
+              <label><input type="radio" name="enquiry" value="purchase" /> Purchase</label>
+              <label><input type="radio" name="enquiry" value="service" /> Service</label>
+              <label><input type="radio" name="enquiry" value="event" /> Event</label>
+            </div>
+          </div>
+
+          <!-- Preferred Contact — Checkbox -->
+          <div class="fg">
+            <label>Preferred Contact Method</label>
+            <div class="radio-group">
+              <label><input type="checkbox" name="pref" value="email" checked /> Email</label>
+              <label><input type="checkbox" name="pref" value="phone" /> Phone</label>
+              <label><input type="checkbox" name="pref" value="whatsapp" /> WhatsApp</label>
+            </div>
+          </div>
+
+          <div class="fg">
+            <label for="c_msg">Message *</label>
+            <textarea id="c_msg" name="message" placeholder="Tell us about your enquiry…" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-gold btn-full">Send Message 🐂</button>
+          <p class="form-msg" id="cMsg"></p>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="ticker-wrap">
+      <span class="ticker-text">
+        🐂 Lamborghini &nbsp;·&nbsp; Contact Us &nbsp;·&nbsp;
+        Book a Test Drive &nbsp;·&nbsp; Exclusive Enquiries &nbsp;·&nbsp;
+        +39 051 6817611 &nbsp;·&nbsp; info@lamborghini.com &nbsp;&nbsp;&nbsp;
+      </span>
+    </div>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Lamborghini</h4>
+        <p>Via Modena, 12<br />40019 Sant'Agata Bolognese, Italy</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="signup.html">Sign Up</a>
+        <a href="signin.html">Sign In</a>
+      </div>
+      <div class="footer-col">
+        <h4>Models</h4>
+        <a href="#">Revuelto</a>
+        <a href="#">Huracán</a>
+        <a href="#">Urus S</a>
+        <a href="#">Sián FKP 37</a>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <div class="social-row">
+          <a href="#">In</a><a href="#">X</a><a href="#">▶</a><a href="#">f</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2024 Automobili Lamborghini S.p.A. &nbsp;|&nbsp; CDAC Mumbai – WPT Assignment 2</div>
+  </footer>
+
+  <script>
+    document.getElementById('hamburger').addEventListener('click', function () {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+
+    document.getElementById('contactForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('c_fname').value.trim();
+      const email = document.getElementById('c_email').value.trim();
+      const msg = document.getElementById('c_msg').value.trim();
+      const out = document.getElementById('cMsg');
+      if (!name || !email || !msg) {
+        out.style.color = '#e74c3c';
+        out.textContent = '⚠️ Please fill all required (*) fields.';
+        return;
+      }
+      out.style.color = '#d4a017';
+      out.textContent = '🐂 Your message has been sent! We will contact you soon.';
+    });
+  </script>
+
+</body>
+</html>

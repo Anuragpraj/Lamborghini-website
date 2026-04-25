@@ -1,0 +1,214 @@
+/* =============================================
+   about.css  —  About Us page styles
+   ============================================= */
+
+/* ===== PAGE HERO ===== */
+.page-hero {
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1000 60%, #0a0a0a 100%);
+  padding: 80px 30px 60px;
+  text-align: center;
+  border-bottom: 2px solid var(--gold);
+}
+
+.page-hero h1 {
+  font-size: clamp(2em, 5vw, 3.5em);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  color: var(--white);
+  margin-bottom: 10px;
+}
+
+.page-hero h1 span { color: var(--gold); }
+
+.page-hero p {
+  font-size: 1em;
+  color: var(--gray);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* ===== STORY SECTION ===== */
+.story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.story-text h3 {
+  font-size: 1.4em;
+  font-weight: 700;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+}
+
+.story-text p {
+  font-size: 0.92em;
+  color: #bbbbbb;
+  line-height: 1.8;
+  margin-bottom: 14px;
+}
+
+.story-visual {
+  background: linear-gradient(135deg, #111 0%, #1e1e00 100%);
+  border: 1px solid var(--gold);
+  border-radius: 10px;
+  height: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.story-visual .big-icon { font-size: 5em; }
+
+.story-visual p {
+  font-size: 0.85em;
+  color: var(--gold);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* ===== TIMELINE ===== */
+.timeline {
+  position: relative;
+  padding: 20px 0;
+  margin-top: 20px;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0; bottom: 0;
+  width: 2px;
+  background: linear-gradient(to bottom, transparent, var(--gold), transparent);
+  transform: translateX(-50%);
+}
+
+.timeline-item {
+  display: flex;
+  justify-content: flex-end;
+  padding-right: calc(50% + 30px);
+  margin-bottom: 36px;
+  position: relative;
+}
+
+.timeline-item:nth-child(even) {
+  justify-content: flex-start;
+  padding-right: 0;
+  padding-left: calc(50% + 30px);
+}
+
+.timeline-dot {
+  position: absolute;
+  left: 50%;
+  top: 16px;
+  width: 14px;
+  height: 14px;
+  background-color: var(--gold);
+  border-radius: 50%;
+  transform: translateX(-50%);
+  border: 2px solid var(--dark);
+  box-shadow: 0 0 8px var(--gold);
+}
+
+.timeline-content {
+  background-color: var(--dark3);
+  border: 1px solid #2a2a2a;
+  border-radius: 8px;
+  padding: 18px 20px;
+  max-width: 320px;
+  transition: border-color 0.2s;
+}
+
+.timeline-content:hover { border-color: var(--gold); }
+
+.timeline-year {
+  font-size: 1.1em;
+  font-weight: 800;
+  color: var(--gold);
+  margin-bottom: 4px;
+}
+
+.timeline-desc {
+  font-size: 0.84em;
+  color: #aaaaaa;
+  line-height: 1.6;
+}
+
+/* ===== TEAM CARDS ===== */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.team-card {
+  background-color: var(--dark3);
+  border: 1px solid #222;
+  border-radius: 10px;
+  padding: 30px 20px;
+  text-align: center;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.team-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-4px);
+}
+
+.team-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background-color: var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8em;
+  margin: 0 auto 14px;
+}
+
+.team-card h4 {
+  font-size: 0.95em;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 4px;
+}
+
+.team-card .role {
+  font-size: 0.78em;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.team-card p {
+  font-size: 0.82em;
+  color: var(--gray);
+  line-height: 1.6;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .story-grid { grid-template-columns: 1fr; }
+
+  .timeline::before { left: 20px; }
+  .timeline-item,
+  .timeline-item:nth-child(even) {
+    padding-left: 50px;
+    padding-right: 0;
+    justify-content: flex-start;
+  }
+  .timeline-dot { left: 20px; }
+  .timeline-content { max-width: 100%; }
+}

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up – Lamborghini</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐂</text></svg>" />
+  <link rel="stylesheet" href="css/shared.css" />
+  <link rel="stylesheet" href="css/forms.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">🐂</span>
+      <span class="logo-text">Lamborghini</span>
+    </a>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li class="dropdown">
+        <a href="#">Models ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="#">Huracán</a></li>
+          <li><a href="#">Urus</a></li>
+          <li><a href="#">Revuelto</a></li>
+          <li><a href="#">Sián</a></li>
+        </ul>
+      </li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="signup.html" class="active">Sign Up</a></li>
+      <li><a href="signin.html" class="btn-nav">Sign In</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== PAGE HERO ===== -->
+  <div class="page-hero">
+    <h1>Join the <span>Bull Club</span></h1>
+    <p>Create your Lamborghini account and get exclusive access to events, launches, and offers.</p>
+  </div>
+
+  <!-- ===== SIGNUP FORM ===== -->
+  <div class="form-wrapper">
+    <div class="form-box">
+      <h2>Sign <span style="color:var(--gold)">Up</span></h2>
+      <p class="form-subtitle">Already a member? <a href="signin.html" style="color:var(--gold);">Sign In</a></p>
+
+      <form id="signupForm" action="#" method="post" novalidate>
+
+        <div class="fg-row">
+          <div class="fg">
+            <label for="s_fname">First Name *</label>
+            <input type="text" id="s_fname" name="first_name" placeholder="Anurag" maxlength="35" required />
+          </div>
+          <div class="fg">
+            <label for="s_lname">Last Name *</label>
+            <input type="text" id="s_lname" name="last_name" placeholder="Kumar" maxlength="35" required />
+          </div>
+        </div>
+
+        <div class="fg">
+          <label for="s_email">Email Address *</label>
+          <input type="email" id="s_email" name="email" placeholder="you@example.com" required />
+        </div>
+
+        <div class="fg">
+          <label for="s_mobile">Mobile Number</label>
+          <input type="tel" id="s_mobile" name="mobile" placeholder="+91 XXXXXXXXXX" maxlength="13" />
+        </div>
+
+        <div class="fg">
+          <label for="s_country">Country</label>
+          <select id="s_country" name="country">
+            <option value="">-- Select Country --</option>
+            <option value="India" selected>India</option>
+            <option value="Italy">Italy</option>
+            <option value="USA">USA</option>
+            <option value="UK">UK</option>
+            <option value="UAE">UAE</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div class="fg">
+          <label for="s_pass">Password *</label>
+          <input type="password" id="s_pass" name="password" placeholder="Min 8 characters" minlength="8" required />
+        </div>
+
+        <div class="fg">
+          <label for="s_cpass">Confirm Password *</label>
+          <input type="password" id="s_cpass" name="confirm_password" placeholder="Re-enter password" required />
+        </div>
+
+        <button type="submit" class="btn btn-gold btn-full">Create Account 🐂</button>
+        <p class="form-msg" id="signupMsg"></p>
+
+      </form>
+
+      <div class="form-link">
+        By signing up, you agree to our <a href="#">Terms</a> &amp; <a href="#">Privacy Policy</a>.
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="ticker-wrap">
+      <span class="ticker-text">
+        🐂 Lamborghini &nbsp;·&nbsp; Join the Bull Club &nbsp;·&nbsp; Exclusive Access &nbsp;·&nbsp;
+        Revuelto &nbsp;·&nbsp; Huracán &nbsp;·&nbsp; Urus S &nbsp;&nbsp;&nbsp;
+      </span>
+    </div>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Lamborghini</h4>
+        <p>Via Modena, 12<br />40019 Sant'Agata Bolognese, Italy</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="signup.html">Sign Up</a>
+        <a href="signin.html">Sign In</a>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <div class="social-row">
+          <a href="#">In</a><a href="#">X</a><a href="#">▶</a><a href="#">f</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2024 Automobili Lamborghini S.p.A. &nbsp;|&nbsp; CDAC Mumbai – WPT Assignment 2</div>
+  </footer>
+
+  <script>
+    document.getElementById('hamburger').addEventListener('click', function () {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+
+    document.getElementById('signupForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const pass  = document.getElementById('s_pass').value;
+      const cpass = document.getElementById('s_cpass').value;
+      const msg   = document.getElementById('signupMsg');
+      if (pass.length < 8) {
+        msg.style.color = '#e74c3c';
+        msg.textContent = '⚠️ Password must be at least 8 characters.';
+        return;
+      }
+      if (pass !== cpass) {
+        msg.style.color = '#e74c3c';
+        msg.textContent = '⚠️ Passwords do not match.';
+        return;
+      }
+      msg.style.color = '#d4a017';
+      msg.textContent = '🐂 Welcome to the Bull Club! Account created.';
+    });
+  </script>
+
+</body>
+</html>

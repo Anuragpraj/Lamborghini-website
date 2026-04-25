@@ -1,0 +1,320 @@
+/* =============================================
+   forms.css — Signup, Signin, Contact pages
+   ============================================= */
+
+/* ===== PAGE HERO (shared with forms) ===== */
+.page-hero {
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1000 60%, #0a0a0a 100%);
+  padding: 80px 30px 60px;
+  text-align: center;
+  border-bottom: 2px solid var(--gold);
+}
+
+.page-hero h1 {
+  font-size: clamp(2em, 5vw, 3.5em);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  color: var(--white);
+  margin-bottom: 10px;
+}
+
+.page-hero h1 span { color: var(--gold); }
+
+.page-hero p {
+  font-size: 1em;
+  color: var(--gray);
+  max-width: 560px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* ===== FORM WRAPPER ===== */
+.form-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 70vh;
+  padding: 60px 20px;
+}
+
+.form-box {
+  background-color: #111111;
+  border: 1px solid #2a2a2a;
+  border-radius: 14px;
+  padding: 46px 42px;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.form-box h2 {
+  font-size: 1.8em;
+  font-weight: 700;
+  color: var(--white);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 6px;
+  text-align: center;
+}
+
+.form-box .form-subtitle {
+  text-align: center;
+  font-size: 0.83em;
+  color: var(--gray);
+  margin-bottom: 30px;
+}
+
+/* Input group */
+.fg {
+  margin-bottom: 20px;
+}
+
+.fg label {
+  display: block;
+  font-size: 0.75em;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  margin-bottom: 7px;
+}
+
+.fg input,
+.fg select,
+.fg textarea {
+  width: 100%;
+  padding: 12px 14px;
+  background-color: #1a1a1a;
+  border: 1.5px solid #333333;
+  border-radius: 6px;
+  font-size: 0.9em;
+  color: var(--light);
+  outline: none;
+  transition: border-color 0.2s, background-color 0.2s;
+  font-family: var(--font);
+}
+
+.fg input:focus,
+.fg select:focus,
+.fg textarea:focus {
+  border-color: var(--gold);
+  background-color: #1e1e00;
+}
+
+.fg textarea { height: 100px; resize: vertical; }
+
+/* Two columns inside form */
+.fg-row {
+  display: flex;
+  gap: 16px;
+}
+
+.fg-row .fg { flex: 1; }
+
+/* Submit button full width */
+.btn-full {
+  width: 100%;
+  padding: 14px;
+  font-size: 1em;
+  margin-top: 6px;
+  text-align: center;
+  border-radius: 6px;
+}
+
+/* Form links */
+.form-link {
+  text-align: center;
+  font-size: 0.84em;
+  color: var(--gray);
+  margin-top: 18px;
+}
+
+.form-link a {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.form-link a:hover { text-decoration: underline; }
+
+/* Message */
+.form-msg {
+  text-align: center;
+  font-size: 0.84em;
+  min-height: 18px;
+  margin-top: 12px;
+}
+
+/* Divider */
+.divider {
+  text-align: center;
+  color: #444;
+  font-size: 0.78em;
+  margin: 18px 0;
+  position: relative;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 38%;
+  height: 1px;
+  background-color: #2a2a2a;
+}
+
+.divider::before { left: 0; }
+.divider::after  { right: 0; }
+
+/* Social row (for signin) */
+.social-login {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.social-login button {
+  flex: 1;
+  padding: 10px;
+  background-color: #1a1a1a;
+  border: 1.5px solid #333;
+  border-radius: 6px;
+  color: var(--light);
+  font-size: 1em;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.social-login button:hover { border-color: var(--gold); }
+
+/* Forgot password */
+.forgot-link {
+  text-align: right;
+  font-size: 0.78em;
+  margin-top: -10px;
+  margin-bottom: 18px;
+}
+
+.forgot-link a { color: var(--gold); }
+
+/* =============================================
+   CONTACT PAGE — two-column layout
+   ============================================= */
+.contact-wrapper {
+  display: flex;
+  max-width: 960px;
+  margin: 60px auto;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+  border: 1px solid #2a2a2a;
+}
+
+/* Left info panel */
+.contact-info {
+  width: 38%;
+  background: linear-gradient(160deg, #1a1000 0%, #2a1800 60%, #0a0a0a 100%);
+  border-right: 1px solid var(--gold);
+  padding: 44px 28px;
+  color: var(--light);
+}
+
+.contact-info h3 {
+  font-size: 1.2em;
+  font-weight: 700;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 26px;
+}
+
+.ci-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.ci-item .ci-icon { font-size: 1.3em; flex-shrink: 0; margin-top: 1px; }
+
+.ci-item p {
+  font-size: 0.85em;
+  color: #aaaaaa;
+  line-height: 1.6;
+}
+
+.ci-item a { color: var(--gold); }
+
+.contact-social {
+  margin-top: 30px;
+  display: flex;
+  gap: 12px;
+}
+
+.contact-social a {
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold);
+  font-size: 0.85em;
+  font-weight: 700;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.contact-social a:hover {
+  background-color: var(--gold);
+  color: var(--dark);
+}
+
+/* Right form panel */
+.contact-form {
+  width: 62%;
+  background-color: #111111;
+  padding: 44px 38px;
+}
+
+.contact-form h3 {
+  font-size: 1.5em;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 26px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Radio/checkbox inline */
+.radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding-top: 4px;
+}
+
+.radio-group label {
+  font-size: 0.85em;
+  color: #aaaaaa;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: var(--gold);
+  width: 15px;
+  height: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-wrapper { flex-direction: column; margin: 30px 16px; }
+  .contact-info, .contact-form { width: 100%; }
+  .contact-info { border-right: none; border-bottom: 1px solid var(--gold); }
+  .form-box { padding: 32px 24px; }
+  .fg-row { flex-direction: column; gap: 0; }
+}
